@@ -1,0 +1,32 @@
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+*.nbi
+*.nbc
+
+# Build artifacts
+build/
+dist/
+*.so
+*.pyd
+*.dll
+*.lib
+
+# Virtual env
+.venv/
+venv/
+
+# Generated outputs
+output/
+
+# Local scratch
+tmp/
+
+# Tool caches
+.pytest_cache/
+.mypy_cache/
+
+# OS/editor
+.DS_Store
+Thumbs.db
